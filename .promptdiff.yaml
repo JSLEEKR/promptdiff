@@ -1,0 +1,28 @@
+# promptdiff configuration
+# https://github.com/JSLEEKR/promptdiff
+
+# Directory to store promptdiff data
+storageDir: .promptdiff
+
+# Default similarity mode: exact | levenshtein | jaccard | cosine | structural
+defaultMode: cosine
+
+# Default similarity threshold (0-1), used when mode != exact
+defaultThreshold: 0.85
+
+# Report format: json | text | markdown
+reportFormat: text
+
+# Provider information (optional, stored in snapshots for reference)
+# provider:
+#   name: openai
+#   model: gpt-4o
+
+# Test suites (optional)
+# suites:
+#   - name: core-prompts
+#     prompts:
+#       - my-system-prompt
+#       - user-greeting
+#     mode: cosine
+#     threshold: 0.90

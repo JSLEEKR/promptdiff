@@ -1,0 +1,45 @@
+{
+  "name": "promptdiff",
+  "version": "1.0.0",
+  "description": "Prompt regression testing CLI — detect drift when your prompts change",
+  "main": "dist/cli.js",
+  "bin": {
+    "promptdiff": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/cli.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src --ext .ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "commander": "^11.1.0",
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.0",
+    "@vitest/coverage-v8": "^1.2.0",
+    "ts-node": "^10.9.2"
+  },
+  "keywords": [
+    "prompt",
+    "regression",
+    "testing",
+    "llm",
+    "diff",
+    "cli",
+    "ai",
+    "snapshot"
+  ],
+  "author": "JSLEEKR",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
